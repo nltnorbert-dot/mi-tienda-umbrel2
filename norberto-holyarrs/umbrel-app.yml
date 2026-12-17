@@ -1,0 +1,18 @@
+manifestVersion: 1
+id: nltnorbert-dot
+category: media
+name: HolyArrs
+version: "1.0.0"
+tagline: Stack de automatización multimedia con HolyArrs
+description: >-
+  Despliegue personalizado de HolyArrs configurado para trabajar con almacenamiento externo y clientes de descarga en umbrelOS.
+developer: Norberto
+website: https://github.com/tu-usuario/mi-tienda-umbrel
+dependencies: []
+repo: https://github.com/tu-usuario/mi-tienda-umbrel
+support: https://github.com/tu-usuario/mi-tienda-umbrel
+port: 8080
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
